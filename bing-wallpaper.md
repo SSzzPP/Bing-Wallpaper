@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-09 | [Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg) 
+
 2026-12-08 | [American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg) 
 
 2026-12-06 | [Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg) 
