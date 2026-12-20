@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-21 | [Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)](https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg) 
+
 2026-12-18 | [First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg) 
 
 2026-12-17 | [Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)](https://cn.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg) 
